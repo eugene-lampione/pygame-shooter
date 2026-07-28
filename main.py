@@ -1,4 +1,4 @@
-import pygame
+import pygame  # pyright: ignore[reportMissingImports]
 import os
 pygame.font.init()
 pygame.mixer.init()
